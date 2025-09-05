@@ -90,7 +90,7 @@ Updates
 ```bash
 docker compose up -d
 ```
-6. Configure firewall + UniFi port forwarding (2456–2457 UDP).
+6. Configure firewall + port forwarding (2456–2457 UDP).
 7. Install GitHub Actions runner on server (as game_server).
 8. Add repo Deploy Key in GitHub for git fetch.
 9. Push changes → CI/CD pipeline redeploys automatically.
